@@ -2,7 +2,7 @@
 let chance = 3;
 
 // Welcoming
-alert("Welcome to Random Number Guessing Game.\nChoose number from 1-10 (You only have "+ chance + " chances)\nHave a good game...")
+alert("Welcome to Random Number Guessing Game.\nChoose number from 1-10 (You only have "+ chance + " chances)\nHave a good game...");
 
 // Ask to play
 let play = true;
@@ -55,4 +55,4 @@ while ( play ) {
 }
 
 // Thanks
-alert("Thanks for playing with us...")
+alert("Thanks for playing with us...");
