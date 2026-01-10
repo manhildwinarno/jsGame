@@ -2,7 +2,7 @@
 let chance = 3;
 
 // Welcoming
-alert("Welcome to Random Number Guessing Game.\nChoose number from 1-10 (You only have "+ chance + " chances)\nHave a good game...");
+alert(`Welcome to Random Number Guessing Game.\nChoose number from 1-10 (You only have ${chance} chances)\nHave a good game...`);
 
 // Ask to play
 let play = true;
@@ -39,13 +39,13 @@ while ( play ) {
     
     // Printing Result
     if ( result == "RIGHT" ) {
-      alert("Your guess is " + result +"\nThe number that we're looking for is: " + comp);
+      alert(`Your guess was ${result}\nThe number that we're looking for is: ${comp}`);
 
     } else if ( i == chance ){
-      alert("Your guess is " + result +"\nYour chance is up..." + "\nThe number that we're looking for is: " + comp);
+      alert(`Your guess was ${result}\nYour chance is up...\nThe number that we're looking for is: ${comp}`);
       
     } else {
-      alert("Your guess is " + result +"\nYou only have " + (chance - i) + " more chances");
+      alert(`Your guess was ${result} \nYou only have ${(chance - i)} more chances`);
 
     }
   }

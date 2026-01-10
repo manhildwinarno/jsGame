@@ -1,5 +1,10 @@
 # jsGame
 Simple and Easy game to make.
+## Game List
+- Suit Jawa
+- Random Number Guessing Game
+- Suit Jawa V2 using DOM
+- Color Changer using DOM
 ## About
 This was my project for learning javascript. You can use it for reference of your project or learn other language too.\
 \

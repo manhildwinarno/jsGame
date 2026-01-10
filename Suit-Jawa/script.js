@@ -31,12 +31,9 @@ while (play) {
 
   // Result
   alert(
-    "Kamu memilih: " +
-      player +
-      "\nKomputer memilih: " +
-      comp +
-      "\nKamu " +
-      result
+    `Kamu memilih: ${player}
+      \nKomputer memilih: ${comp}
+      \nKamu ${result}`
   );
   play = confirm("Mau main lagi?");
 }

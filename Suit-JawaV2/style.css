@@ -1,0 +1,162 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  font-family: "Oswald", sans-serif;
+}
+
+.container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+.player {
+  display: grid;
+  grid-template-columns: 1fr;
+  justify-items: center;
+  align-items: center;
+
+  background-color: black;
+}
+
+.comp {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: rgb(255, 255, 255);
+}
+
+.comp p {
+  color: black;
+  cursor: default;
+}
+
+p {
+  font-size: 50px;
+  color: white;
+}
+
+.gajah {
+  background-color: rgb(61, 50, 115);
+  width: 100%;
+  height: 100%;
+
+  cursor: pointer;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: .3s;
+}
+
+.gajah:hover {
+  transform: translateX(20px);
+}
+
+.orang {
+  background-color: rgb(218, 228, 87);
+  width: 100%;
+  height: 100%;
+
+  cursor: pointer;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  transition: .3s;
+}
+
+.orang:hover {
+  transform: translateX(20px);
+}
+
+.semut {
+  background-color: rgb(61, 50, 115);
+  width: 100%;
+  height: 100%;
+
+  cursor: pointer;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  transition: .3s;
+}
+
+.semut:hover {
+  transform: translateX(20px);
+}
+
+.result-container {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  right: 0;
+  left: 0;
+  background-color: hsl(0, 0%, 0%, .5);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.result {
+  position: relative;
+  height: 150px;
+  max-width: 380px;
+  width: 100%;
+  background-color: rgb(228, 229, 229);
+  border-radius: 30px;
+  animation: show 1s;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  gap: 15px;
+}
+
+.none {
+  display: none;
+}
+
+@keyframes show {
+  0% {
+    transform: scale(0);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.result p:nth-child(1) {
+  color: black;
+  cursor: default;
+}
+
+.again {
+  background-color: black;
+  color: white;
+  font-size: 20px;
+  border-radius: 10px;
+  width: 40%;
+  padding: 3px;
+  text-align: center;
+  border: none;
+  cursor: pointer;
+}
+
+.again:hover {
+  background-color: #636363;
+}
